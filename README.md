@@ -60,3 +60,7 @@ BS Cybersecurity Student
 
 1.0
 
+## Live Application
+
+[Launch AI Research Agent](https://research-agent-by-salman.streamlit.app)
+
